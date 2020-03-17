@@ -1,1 +1,1 @@
-Please refer to the readme.md located in the root directory of the project, and for more details, check the user guide: https://www.semtech.com/uploads/documents/picocell_gateway_user_guide.pdf
+Please refer to the readme.md located in the root directory of the project, and for more details, check the user guide [here](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/44000000MDq1/DtoLJM8j812zylUg.kBoVf.rm.7cI7kcGABuzpBLQLg)
